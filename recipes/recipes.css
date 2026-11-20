@@ -31,24 +31,31 @@ body {
 }
 .search-bar-box {
     display: flex;
-    flex-direction: row;
     border: 2px solid black;
     border-radius: 10px;
     margin-bottom: 20px;
     padding: 5px;
 }
-.search-bar-box p {
-    margin-left: 8px;
-    color: gray;
-    font-size: 20px;
-}
 .search-bar-box img {
     width: 50px;
     height: auto;
+    margin: 0;
+    border: none;
+    padding: 0;
+}
+.search-bar-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    min-width: 0;
+}
+.image-button {
     margin-left: auto;
-    margin-right: 5px;
+    border: none;
     border-left: 2px solid black;
-    padding-left: 7px;
+    background: white;
+    padding: 0 8px;
 }
 .main-card {
     display: flex;
@@ -69,9 +76,6 @@ body {
 .main-card h1 {
     color: rgb(3, 193, 232);
     font-family: "Amatic SC";
-}
-.main-card p {
-    display: none;
 }
 .main-card button {
     width: 80px;
@@ -99,10 +103,10 @@ footer {
     display: flex;
     justify-content: center;
 }
-
-
-
-
+.recipe-container {
+    display: grid;
+    gap: 20px;
+}
 
 @media screen and (min-width: 550px) {
     .social {
@@ -121,9 +125,6 @@ footer {
     }
     .main-card-sub {
         margin-left: 15px;
-    }
-    .social {
-        justify-content: flex-end;
     }
     footer {
         margin-top: -70px;

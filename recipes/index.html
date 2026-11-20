@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recipes</title>
     <link rel="stylesheet" href="recipes.css">
+    <script src="recipes.js" defer></script>
 </head>
 <body>
     <main class="menu">
@@ -13,28 +14,17 @@
             <p>Recipe Book</p>
         </div> 
         <div class="search-bar-box">
-            <p>Find a Recipe</p>
-            <img src="images/search.svg" alt="search icon">
+            <label for="search"></label>
+            <input id="search" type="text" placeholder="Find a Recipe">
+            
+            <button type="submit" id="search-button" class="image-button">
+                <img src="images/search.svg" alt="search icon">
+            </button>
         </div>
-        <div class="main-card">
-            <img src="images/apple-crisp.jpg" alt="apple crisp">
-            <div class="main-card-sub">
-                <button>dessert</button>
-                <h1>Apple Crisp</h1>
-                <span
-                    class="rating"
-                    role="img"
-                    aria-label="Rating: 4 out of 5 stars"
-                >
-                <span aria-hidden="true" class="icon-star">⭐</span>
-                <span aria-hidden="true" class="icon-star">⭐</span>
-                <span aria-hidden="true" class="icon-star">⭐</span>
-                <span aria-hidden="true" class="icon-star">⭐</span>
-                <span aria-hidden="true" class="icon-star-empty">☆</span>
-                </span>
-                <p>This apple crisp recipe is a simple yet delicious fall dessert that's great served warm with vanilla ice cream.</p>
-            </div>
+        <div id="recipe-container" class="recipe-container">
+
         </div>
+
         <!-- Open Graph (Facebook, LinkedIn, etc.) -->
         <meta property="og:type" content="website">
         <meta property="og:title" content="Your Title">

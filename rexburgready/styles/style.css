@@ -12,7 +12,7 @@ body {
 
 .nav-bar {
     display: flex;
-    background-color: #3F88C5;
+    background-color: #246A9B;
     align-items: center;
     gap: 2rem;
     flex-wrap: wrap;
@@ -25,7 +25,8 @@ body {
 }
 
 .nav-bar a:hover {
-    color: #F2C14E;
+    color: white;
+    text-decoration: underline;
 }
 
 .nav-bar img {
@@ -110,7 +111,8 @@ main {
     padding: 5px;
     max-width: 500px;
     margin-top: 20px;
-    background-color: #3F88C5;
+    background-color: #246A9B;
+    color: white;
 }
 
 .main-menu img {
@@ -152,7 +154,7 @@ main {
 }
 
 footer {
-    background-color: #3F88C5;
+    background-color: #246A9B;
     padding: 5px;
     margin-top: 75px;
     color: white;
